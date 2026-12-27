@@ -1,0 +1,45 @@
+{
+  "id": "sony-xm6",
+  "name": "Sony WH-1000XM6",
+  "version": "1.0.0",
+  "apiVersion": 1,
+  "author": "shinyypig",
+  "homepage": "https://github.com/shinyypig/sunmao-plugin-sony-xm6",
+  "description": "See the battery of the headphones and switch their noise control from the menu bar, much like AirPods.",
+  "icon": "headphones",
+  "permissions": ["bluetooth", "ui", "hotkey"],
+  "bluetooth": ["956c7b26-d49a-4ba8-b03f-b17d393cb6e2"],
+  "settings": [
+    {
+      "key": "cycle",
+      "type": "hotkey",
+      "title": "Switch noise control",
+      "description": "Goes through Noise Cancelling, Adaptive and Ambient Sound, one with each press.",
+      "default": "ctrl+alt+n"
+    },
+    {
+      "key": "level",
+      "type": "number",
+      "title": "Ambient sound level",
+      "description": "How much of your surroundings you hear with Ambient Sound.",
+      "default": 20,
+      "min": 1,
+      "max": 20,
+      "step": 1
+    },
+    {
+      "key": "voice",
+      "type": "toggle",
+      "title": "Focus on voices",
+      "description": "Lets voices through and holds back other noise, with Ambient Sound and Adaptive.",
+      "default": false
+    },
+    {
+      "key": "lowBattery",
+      "type": "toggle",
+      "title": "Show when the battery is low",
+      "description": "At 20% and at 10%.",
+      "default": true
+    }
+  ]
+}
