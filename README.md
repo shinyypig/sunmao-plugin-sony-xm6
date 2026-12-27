@@ -31,7 +31,8 @@ your phone.
 
 ## Install
 
-In Sunmao: Settings, the + below the list, then `shinyypig/sunmao-plugin-sony-xm6`. Pair the
+In Sunmao: Settings, the + below the list, then `shinyypig/sunmao-plugin-sony-xm6`.
+Needs Sunmao 0.2.0 or later. Pair the
 headphones in System Settings > Bluetooth first. macOS asks whether Sunmao may use Bluetooth.
 
 ## Permissions
